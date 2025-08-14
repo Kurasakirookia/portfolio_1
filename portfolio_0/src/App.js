@@ -2,19 +2,44 @@
 import './App.css';
 import HomePage from "./pages/HomePage"
 import Navbar from "./components/Navbar"
-import React from 'react';
+// import Footer from "./components/Footer"
+import GraphicDetails from './pages/GraphicDetails';
+import LandingSection from './pages/LandingSection';
+import ZoomScrollPage from './pages/ZoomScrollPage';
+// import Layout from './components/Layout';
+// import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-
-
+import Projects from './pages/Projects';
+import Scroll from "./components/ScrollText"
+import ScrollTextComponent from './components/ScrollTextComponent';
+import Contact_me from './components/Contact_me';
+// import SkillsSection from './components/SkillsSection';
+// import ExperienceSection from './components/ExperienceSection';
 function App() {
   return (
     
-   <Router>
+   <Router basename="/portfolio">
     <Navbar></Navbar>
       
-      <Routes>
-      <Route path="/" element={<HomePage/>}/>
+      <Routes >
+        {/* <Route element={<Layout />}> */}
+            <Route path="/" element={<HomePage/>}/>
+            <Route path="/GraphicDetails" element={<GraphicDetails/>}/>
+            <Route path='/LandingSection' element={<LandingSection/>}/>
+            <Route path='/ZoomScrollPage' element={<ZoomScrollPage/>}/>
+            <Route path='/Projects' element={<Projects/>}/>
+            <Route path='/scroll' element={<Scroll/>}/>
+            <Route path='/scrollComponent' element={<ScrollTextComponent/>}/>
+            <Route path='/contact_me' element={<Contact_me/>}/>
+            {/* testing  */}
+            {/* <Route path='SkillSection' element={<SkillsSection/>}/>  */}
+            {/* <Route path='experiences' element={<ExperienceSection/>}/>  */}
+
+            {/* <Route path='contact_me' element={<contact_me/>}/> */}
+
+        {/* </Route> */}
       </Routes>
+    {/* <Footer></Footer> */}
    </Router>
   );
 }

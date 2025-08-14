@@ -1,69 +1,60 @@
-/* 
 
-.container {
-    position: relative;
-    height: 300vh; 
-    background-color: black;
-}
-
-.scroll-section {
-    position: sticky;
-    top: 0;
-    height: 100vh;
-    overflow: hidden;
-    z-index: 2;
-}
-
-.box {
-    position: absolute;
-    width: 100%;
-    height: 50vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-
-.box1, .box2 {
+body{
     background-color: #FFE6E3;
+   
 }
-
-
-.next-section {
-    height: 100vh;
-    background-color: white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 1; 
-}
-
-.section{
-    all: unset;
-    height: 168px;
-}
-.box1 {
-    background-color: #FFE6E3;
-    align-items: flex-end;
-}
-
-.box2 {
-    background-color:#FFE6E3;
-    align-items: flex-start;
-} */
-
 .container {
+    
     position: relative;
-    height: 155vh; /* Enough space for scroll transitions */
+
+    height: 310vh; /* Enough space for scroll transitions */
     background-color: #B9B28A;
+    z-index: 0;
+      /* background-image: url("../assests/homepage_2.png"); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    background-repeat: no-repeat;   */
+    
 }
 
+.sticky-bg-wrapper {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+.sticky-bg{
+    position: sticky;
+    top: 0;
+     height: 100vh;
+     width: 100%;
+     overflow: hidden;
+     z-index: 0;
+}
+
+
+.background-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
 .scroll-section {
+    margin-top: -100vh;
     position: sticky;
     top: 0;
     height: 100vh;
     overflow: hidden;
-    z-index: 2;
+    
+     z-index: 2;
+  
+  pointer-events: none;
 }
 
 .box {
@@ -74,20 +65,61 @@
     justify-content: center;
     align-items: center;
     transition: transform 0.4s ease-out;
+    /* z-index: 2; */
 }
 
 .box1, .box2 {
+    
     background-color: #FFE6E3;
 }
 
+
+
+
 /* Black Background Section (Appears After Scroll) */
 .black-section {
-    height: 100vh;
-    background-color: black;
+    height: 90%;
+    background-color:#FFE6E3;
     display: flex;
     justify-content: center;
     align-items: center;
-    z-index: 1;
+    /* z-index: 1; */
+}
+
+.inner_black{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.card{
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.projects{
+    height: 85%;
+    width: 33%;
+    background-color:antiquewhite;
+    
+}
+
+
+.graphic{
+    height: 85%;
+    width: 33%;
+    background-color:antiquewhite;
+    
+
+}
+
+
+.footer{
+    height: 50vh;
+    width: 100%;
+    background-color: #2c2d29;
 }
 
 /* Next Section Appears After the Black Background */
@@ -172,10 +204,209 @@
     height: auto;
 }
 
-.me_img{
+.me_div{
     width: 60%;
+    border: 1px soild black;
+    
+}
+.me_img{
+    height :100px;
+    
+    object-fit: contain;
 }
 .text_container{
     width: 20%;
+
+}
+
+
+/* intro section */
+.intro_section{
+    position: relative;
+    width: 100vw;
+    height: 95vh;
+    background-color:#FFE6E3;
+    display: flex;
+    justify-content: center;
+}
+.tejas_intro_image_container{
+    position: sticky;
+    min-width:50%;
+    max-width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tejas_intro_image_container>img{
+    height: 80%;
+}
+
+.right_intro{
+    position: relative;
+    min-width:50%;
+    max-width: 50%;    
+    display: flex;
+    flex-direction: column;
+    scroll-snap-type: y mandatory;
+    overflow-y: scroll;
+    height: 100vh;
+    
+
+    
+}
+.right_intro::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+.tejas_intro{
+    
+    
+    display: flex;
+    flex-direction: column;
+    min-height: 90vh;
+    justify-content: center;
+    
+}
+.tejas_intro>.texts{
+  
+    width: 100%;
+    padding: 0px;
+    text-align: left;
+    margin: 0px;
+    font-size: 50px;
+ 
+}
+.right_intro>.texts{
+  
+}
+.tejas_intro>.textp{
+    all: unset;
+    width: 60%;
+    padding:2vh ;
+    display: flex;
+    align-items: center;
+    
+
+}
+.tejas_intro>.texts{
+   
+}
+.exprience_intro{
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin:5vh 0vh 24vh 0vh;
+
+}
+.exprience_intro>.texts{
+    font-size: 50px;
+    margin: 0px;
+}
+
+.experience_container{
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+.experience_container>.row{
+    display: flex;
+    
+} 
+.experience_container>.company{
+    min-width:40% ;
+    max-width: 40%;
+    height: auto;
+    display: flex;
+    /* flex-wrap: wrap; */
+    align-items: center;
+    padding: 2vh;
+}
+
+.company>img{
+    height: 50px;
+    width: 50px;
+    border-radius: 1vh;
+    object-fit: contain;
+
+}
+.company_details{
+    
+    display: flex;
+    flex-direction: column;
+   
+}
+.company_details>p{
+    all: unset;
+    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 15px;
+    
+}
+.company_details>.company_name{
+    color:black;
+    font-weight: 600;
+    text-decoration: none;
+    padding-left: 15px;
+    font-size: 24px;
+}
+/* custom cursor  */
+.hover-target {
+  position: relative;
+  height: 100vh;
+  background-color: #FFE6E3;
+  cursor: none; /* Hide system cursor */
+}
+
+.custom-cursor {
+  position: fixed;
+  z-index: 9999;
+  background-color: #FE2726;
+  color: white;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  pointer-events: none;
+  font-family: Arial, sans-serif;
+  transition: transform 0.1s ease;
+}
+
+
+.sticky_section_title>h1{
+  
+    background-color:#FFE6E3;
+}
+.skills_intro{
+    height: 95vh;
+}
+.skills_intro>.exprience_intro>.experience_container{
+    margin-top: 5vh;
+}
+
+
+.skills_intro{
+    padding-left: 5vw;
+}
+.sticky_section_title{
+    
+    top: 0;
+    background-color:#FFE6E3; 
+    z-index: 1; 
+    position: sticky;
+    padding: 10px 0;
+}
+
+.scrolltextcomponent_container{
+    /* all: unset; */
+    height: 200vh;
+    width: 100vw;
+    background-color:#2c2d29;
+
+}
+.container_2{
+    
+    height: 100%;
+    width: 100%;
 
 }
