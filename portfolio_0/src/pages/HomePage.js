@@ -3,13 +3,12 @@ import "../css/HomePage.css";
 import { motion, useScroll, useTransform } from "framer-motion";
 import top_img from "../assests/tejas_top.png";
 import bottom_img from "../assests/tejas_bottom.png";
-import tejas from "../assests/IMG-20250221-WA0017-removebg-preview.png"
+
 import { Link } from "react-router-dom";
 import { useState, useEffect } from "react";
 import homeimg from "../assests/hem.JPG"
 import frame_img from "../assests/frame_portfolio.png"
-// import experience from "../data/experience";
-// import skills from "../data/skills"
+
 import ScrollTextComponent from "../components/ScrollTextComponent";
 import Contact_me from "../components/Contact_me";
 import SkillsSection from "../components/SkillsSection";
@@ -18,31 +17,12 @@ const HomePage = () => {
  
   const { scrollYProgress } = useScroll();
 
-  // Move boxes away
+
   const moveUp = useTransform(scrollYProgress, [0, 0.5], ["0%", "-110vh"]);
   const moveDown = useTransform(scrollYProgress, [0, 0.5], ["50vh", "160vh"]);
-  
-  // Gradually disappear
-  const opacityEffect = useTransform(scrollYProgress, [0.6, 0.8], [1, 0]);
-  // const { scrollYProgress } = useScroll();
-  // const fixedImageOpacity = useTransform(scrollYProgress, [0, 0.5, 0.55], [1, 1, 0]); 
 
-  //  const leftRef = useRef(null);
-  //   const rightRef = useRef(null);
-  
-  //   useEffect(() => {
-  //     const handleScroll = () => {
-  //       const scrollY = window.scrollY;
-  //       if (leftRef.current && rightRef.current) {
-  //         leftRef.current.style.transform = `translateX(${scrollY * 1}px)`;
-  //         rightRef.current.style.transform = `translateX(${-scrollY * 1}px)`;
-  //       }
-  //     };
-  
-  //     window.addEventListener("scroll", handleScroll);
-  //     return () => window.removeEventListener("scroll", handleScroll);
-  //   }, []);
-  //   console.log("ScrollText mounted");
+  const opacityEffect = useTransform(scrollYProgress, [0.6, 0.8], [1, 0]);
+
 const [showCursor, setShowCursor] = useState(false);
   const [position, setPosition] = useState({ x: 0, y: 0 });
 
@@ -137,8 +117,8 @@ const [showCursor, setShowCursor] = useState(false);
       )}
 
         <div className="tejas_intro">
-          <h2 className="texts">ABOUT ME</h2>
-          <p className="textp"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, unde. qui asperiores ea hic facilis eum magnam porro! Velit <br />exercitationem perspiciatis, odio accusantium aliquam omnis <br /> aut quo, ab distinctio quidem, delectus fuga voluptatem! Iusto!</p>
+          <h2 className="texth">ABOUT ME</h2>
+          <p className="textm"> I’m Tejas — a curious, tech-loving Computer Science student who dives headfirst into projects, whether it’s building an H&M clone, crafting a student club website, or playing around with AI like it’s my personal sandbox. I’ve got that mix of “I’ll figure it out” confidence and “I’ll Google it at 2 AM” dedication. I’m always stacking skills, chasing new ideas, and turning “what if” into “I built this.”</p>
         </div>
 
         <ExperienceSection/>
@@ -168,7 +148,7 @@ const [showCursor, setShowCursor] = useState(false);
       )}
       
           <div className="sticky_section_title">
-            <h1 className="texts">Skills</h1>
+            <h1 className="texth">Skills</h1>
           </div>
           
 

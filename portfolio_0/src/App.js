@@ -31,6 +31,8 @@ import ManageGraphics from './admin/ManageGraphics';
 import UpdateProject from './admin/UpdateProjects';
 import ManageProjects from './admin/ManageProjects';
 
+import AdminRoute from "./components/AdminRoute";
+import AdminLogin from './admin/AdminLogin';
 function App() {
   return (
     
@@ -55,20 +57,24 @@ function App() {
 
 
             {/* admin */}
-            <Route path='/admin' element={<AdminDashboard/>}/>
-            <Route path='/experiences/addExperience' element={<AddExperience/>}/>
-            <Route path='/skills/addSkill' element={<AddSkill/>}/>
-            <Route path='/graphics/addGraphic' element={<AddGraphic/>}/>
-            <Route path='/projects/addProject' element={<AddProject/>}/>
-            <Route path='/admin/skills' element={<ManageSkills/>}/>
-            <Route path='/admin/updateSkills/:id' element={<UpdateSkill/>}/>
-            <Route path='/admin/experiences' element={<ManageExperience/>}/>
-            <Route path='/admin/updateExperience/:id' element={<UpdateExperience/>}/>
-            <Route path='/admin/updateGraphics/:id' element={<UpdateGraphic/>}/>
-            <Route path='/admin/graphics' element={<ManageGraphics/>}/>
-            <Route path='/admin/updateProjects/:id' element={<UpdateProject/>}/>
-            <Route path='/admin/projects' element={<ManageProjects/>}/>
-
+            
+            <Route element={<AdminRoute />}>
+                <Route path='/admin' element={<AdminDashboard/>}/>
+                <Route path='/experiences/addExperience' element={<AddExperience/>}/>
+                <Route path='/skills/addSkill' element={<AddSkill/>}/>
+                <Route path='/graphics/addGraphic' element={<AddGraphic/>}/>
+                <Route path='/projects/addProject' element={<AddProject/>}/>
+                <Route path='/admin/skills' element={<ManageSkills/>}/>
+                <Route path='/admin/updateSkills/:id' element={<UpdateSkill/>}/>
+                <Route path='/admin/experiences' element={<ManageExperience/>}/>
+                <Route path='/admin/updateExperience/:id' element={<UpdateExperience/>}/>
+                <Route path='/admin/updateGraphics/:id' element={<UpdateGraphic/>}/>
+                <Route path='/admin/graphics' element={<ManageGraphics/>}/>
+                <Route path='/admin/updateProjects/:id' element={<UpdateProject/>}/>
+                <Route path='/admin/projects' element={<ManageProjects/>}/>
+            </Route>
+            <Route path='/login' element={<AdminLogin/>}/>
+            
         {/* </Route> */}
       </Routes>
     {/* <Footer></Footer> */}

@@ -20,6 +20,7 @@ app.use(cors({
 app.use(express.json());
 
 // Routes
+app.use("/api/auth", require("./routes/authRoute"));
 app.use("/api/home", require("./routes/homeRoute"));
 app.use("/api/admin", require("./routes/adminRoute"));
 

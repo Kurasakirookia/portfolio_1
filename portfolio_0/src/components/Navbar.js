@@ -2,7 +2,7 @@
   import { Link } from 'react-router-dom';
   import "../css/Navbar.css"
   import nav_logo from "../assests/tejas_logo_red.png"
-  import sign from "../assests/sign_tejas.png";
+
 
   const Navbar = () => {
     return (

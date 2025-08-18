@@ -419,3 +419,20 @@ margin-bottom: 20vh;
     width: 100%;
 
 }
+
+.texth{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 200;
+    letter-spacing: 1.5px;
+     /* display: inline-block;
+    transform: scaleX(1.5) */
+    font-size: 50px;
+}
+
+.texts{
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.textm{
+    font-family: Arial, Helvetica, sans-serif;
+}

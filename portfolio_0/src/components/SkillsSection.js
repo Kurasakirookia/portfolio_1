@@ -14,14 +14,14 @@ export default function SkillsSection() {
     <div id="skill_container">
       {skills.map((skill, skillIndex) => (
         <div className="exprience_intro" id={skill.skillName.toLowerCase().replace(/\s+/g, "_")} key={skillIndex}>
-          <h2 className="texts">{skill.skillName}</h2>
+          <h2 className="texth">{skill.skillName}</h2>
           <div className="experience_container">
             {skill.tools.map((tool, toolIndex) => (
               <div className={`company company${toolIndex}`} key={toolIndex}>
                 <img src={`http://localhost:5000${tool.logoSrc}`} alt={tool.logoSrc} className="logoicon" />
                 <div className="company_details">
-                  <span className="company_name textp">{tool.name}</span>
-                  <p className="texts tenur textp">
+                  <span className="company_name textm">{tool.name}</span>
+                  <p className="texts tenur texts">
                     {tool.role && <b>{tool.role}</b>} &emsp;
                     {tool.level && <b>{tool.level}</b>}
                   </p>

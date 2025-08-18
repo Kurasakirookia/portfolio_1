@@ -60,15 +60,12 @@ const ZoomScrollPage = () => {
                 style={{ transform: `scale(${scale})` }}
             >
                 <img src={graphic} alt="Tejas" className="zoom-image" />
-                {/* <div className="zoom-text">
-                <h1>Hi, I'm Tejas</h1>
-                <p>Scroll up to zoom out</p>
-                </div> */}
+                
             </section>
             
             </div>
             
-            {/* <Link to="/GraphicDetails"> */}
+    
             <div className="gallery-container">
         {graphics.slice(0).map((item, idx) => (
           <img
@@ -76,7 +73,7 @@ const ZoomScrollPage = () => {
             src={`http://localhost:5000${item.imageSrc}`}
             alt={item.name}
             className="gallery-img"
-            onClick={() => handleClick(item.imageSrc, idx)}
+            onClick={() => handleClick(`http://localhost:5000${item.imageSrc}`, idx)}
             style={{ cursor: "pointer" }}
           />
         ))}

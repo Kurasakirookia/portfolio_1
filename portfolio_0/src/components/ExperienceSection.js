@@ -17,7 +17,7 @@ const ExperienceSection = () => {
 
   return (
     <div className="exprience_intro">
-      <h2 className="texts">Experience</h2>
+      <h2 className="texth">Experience</h2>
       <div className="experience_container">
         {experience.map((company, index) => (
           <div className={`company company${index}`} key={company._id || index}>
@@ -28,12 +28,12 @@ const ExperienceSection = () => {
             />
             <div className="company_details">
               <Link
-                className="company_name textp"
+                className="company_name textm"
                 to="scrollComponent"
               >
                 {company.companyName}
               </Link>
-              <p className="texts tenur textp">
+              <p className="texts tenur ">
                 <b>{company.role}</b>
               </p>
             </div>
