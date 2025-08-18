@@ -1,5 +1,7 @@
 
 import './App.css';
+import { ToastContainer } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 import HomePage from "./pages/HomePage"
 import Navbar from "./components/Navbar"
 // import Footer from "./components/Footer"
@@ -15,6 +17,20 @@ import ScrollTextComponent from './components/ScrollTextComponent';
 import Contact_me from './components/Contact_me';
 // import SkillsSection from './components/SkillsSection';
 // import ExperienceSection from './components/ExperienceSection';
+import AdminDashboard from './admin/AdminDashboard';
+import AddExperience from './admin/AddExperience';
+import AddSkill from './admin/AddSkill';
+import AddGraphic from './admin/AddGraphics';
+import AddProject from './admin/AddProjects';
+import ManageSkills from './admin/ManageSkills';
+import UpdateSkill from './admin/updateSkills';
+import UpdateExperience from './admin/UpdateExpereince';
+import ManageExperience from './admin/ManageExperience';
+import UpdateGraphic from './admin/UpdateGraphics';
+import ManageGraphics from './admin/ManageGraphics';
+import UpdateProject from './admin/UpdateProjects';
+import ManageProjects from './admin/ManageProjects';
+
 function App() {
   return (
     
@@ -37,10 +53,43 @@ function App() {
 
             {/* <Route path='contact_me' element={<contact_me/>}/> */}
 
+
+            {/* admin */}
+            <Route path='/admin' element={<AdminDashboard/>}/>
+            <Route path='/experiences/addExperience' element={<AddExperience/>}/>
+            <Route path='/skills/addSkill' element={<AddSkill/>}/>
+            <Route path='/graphics/addGraphic' element={<AddGraphic/>}/>
+            <Route path='/projects/addProject' element={<AddProject/>}/>
+            <Route path='/admin/skills' element={<ManageSkills/>}/>
+            <Route path='/admin/updateSkills/:id' element={<UpdateSkill/>}/>
+            <Route path='/admin/experiences' element={<ManageExperience/>}/>
+            <Route path='/admin/updateExperience/:id' element={<UpdateExperience/>}/>
+            <Route path='/admin/updateGraphics/:id' element={<UpdateGraphic/>}/>
+            <Route path='/admin/graphics' element={<ManageGraphics/>}/>
+            <Route path='/admin/updateProjects/:id' element={<UpdateProject/>}/>
+            <Route path='/admin/projects' element={<ManageProjects/>}/>
+
         {/* </Route> */}
       </Routes>
     {/* <Footer></Footer> */}
+
+    <div>
+      {/* Your app content */}
+      <ToastContainer 
+        position="top-right"
+        autoClose={3000}
+        hideProgressBar={false}
+        newestOnTop={false}
+        closeOnClick
+        rtl={false}
+        pauseOnFocusLoss
+        draggable
+        pauseOnHover
+      />
+    </div>
    </Router>
+
+   
   );
 }
 

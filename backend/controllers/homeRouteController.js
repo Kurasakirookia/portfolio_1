@@ -2,6 +2,7 @@
 const Skill = require("../models/skills");
 const Experience = require("../models/experiences");
 const Project=require("../models/projects.js");
+const Graphic = require("../models/graphics.js");
 
 // @desc   Get all skills
 // @route  GET /api/skills
@@ -38,4 +39,15 @@ const getProjects = async (req, res) => {
   }
 };
 
-module.exports = { getSkills,getExperiences,getProjects };
+
+//___________graphics
+const getGraphics = async (req, res) => {
+  try {
+    const graphics = await Graphic.find().sort({ uploadedAt: -1 });
+    res.status(200).json(graphics);
+  } catch (error) {
+    res.status(500).json({ message: "Error fetching graphics", error });
+  }
+};
+
+module.exports = { getSkills,getExperiences,getProjects, getGraphics};

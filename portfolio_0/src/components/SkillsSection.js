@@ -11,7 +11,7 @@ export default function SkillsSection() {
   }, []);
 
   return (
-    <div>
+    <div id="skill_container">
       {skills.map((skill, skillIndex) => (
         <div className="exprience_intro" id={skill.skillName.toLowerCase().replace(/\s+/g, "_")} key={skillIndex}>
           <h2 className="texts">{skill.skillName}</h2>
